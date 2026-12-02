@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "methodology_version": "v0.2",
   "data_source": "live",
   "universe": [
@@ -16,9 +16,9 @@
       "iso3": "USA",
       "provenance": {
         "curve_slope_2s10s": "mock",
-        "equity_3m_return": "yahoo:2026-11",
+        "equity_3m_return": "yahoo:2026-12",
         "equity_forward_pe": "mock",
-        "fx_3m_return": "yahoo:2026-11",
+        "fx_3m_return": "yahoo:2026-12",
         "fx_carry": "derived:policy_rate_diff",
         "gdp_consensus": "imf_weo:2026",
         "gdp_growth": "world_bank:2025",
@@ -50,7 +50,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -106,7 +106,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -170,7 +170,7 @@
             "signal": 0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [
               "resilient"
@@ -240,7 +240,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -300,9 +300,9 @@
       "iso3": "CAN",
       "provenance": {
         "curve_slope_2s10s": "mock",
-        "equity_3m_return": "yahoo:2026-11",
+        "equity_3m_return": "yahoo:2026-12",
         "equity_forward_pe": "mock",
-        "fx_3m_return": "yahoo:2026-11",
+        "fx_3m_return": "yahoo:2026-12",
         "fx_carry": "derived:policy_rate_diff",
         "gdp_consensus": "imf_weo:2026",
         "gdp_growth": "world_bank:2025",
@@ -334,7 +334,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -366,11 +366,17 @@
               "value": -1.0,
               "weight": 0.3,
               "contribution": -0.3
+            },
+            {
+              "feature": "fx_3m_return_rank",
+              "value": -0.2,
+              "weight": 0.2,
+              "contribution": -0.04
             }
           ],
           "conviction": {
-            "band": "medium",
-            "net_lean": 0.2308,
+            "band": "low",
+            "net_lean": 0.1282,
             "top_driver_share": 0.3846,
             "top_driver": "growth_surprise",
             "narrative": "no_view"
@@ -390,7 +396,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -446,7 +452,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -504,7 +510,7 @@
             "signal": -0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [],
             "negative_factors": [
@@ -578,9 +584,9 @@
       "iso3": "CHN",
       "provenance": {
         "curve_slope_2s10s": "mock",
-        "equity_3m_return": "yahoo:2026-11",
+        "equity_3m_return": "yahoo:2026-12",
         "equity_forward_pe": "mock",
-        "fx_3m_return": "yahoo:2026-11",
+        "fx_3m_return": "yahoo:2026-12",
         "fx_carry": "derived:policy_rate_diff",
         "gdp_consensus": "imf_weo:2026",
         "gdp_growth": "world_bank:2025",
@@ -612,7 +618,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -668,7 +674,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -726,7 +732,7 @@
             "signal": -0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [],
             "negative_factors": [
@@ -796,7 +802,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -856,9 +862,9 @@
       "iso3": "JPN",
       "provenance": {
         "curve_slope_2s10s": "mock",
-        "equity_3m_return": "yahoo:2026-11",
+        "equity_3m_return": "yahoo:2026-12",
         "equity_forward_pe": "mock",
-        "fx_3m_return": "yahoo:2026-11",
+        "fx_3m_return": "yahoo:2026-12",
         "fx_carry": "derived:policy_rate_diff",
         "gdp_consensus": "imf_weo:2026",
         "gdp_growth": "world_bank:2025",
@@ -892,7 +898,7 @@
             "signal": -0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [],
             "negative_factors": [
@@ -918,6 +924,12 @@
               "value": -0.6,
               "weight": -0.1,
               "contribution": 0.06
+            },
+            {
+              "feature": "fx_3m_return_rank",
+              "value": 0.2,
+              "weight": 0.2,
+              "contribution": 0.04
             }
           ],
           "top_negative_drivers": [
@@ -942,7 +954,7 @@
           ],
           "conviction": {
             "band": "high",
-            "net_lean": 0.7778,
+            "net_lean": 0.6296,
             "top_driver_share": 0.3704,
             "top_driver": "fx_carry",
             "narrative": "agrees"
@@ -962,7 +974,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1018,7 +1030,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1080,7 +1092,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1146,9 +1158,9 @@
       "iso3": "BRA",
       "provenance": {
         "curve_slope_2s10s": "mock",
-        "equity_3m_return": "yahoo:2026-11",
+        "equity_3m_return": "yahoo:2026-12",
         "equity_forward_pe": "mock",
-        "fx_3m_return": "yahoo:2026-11",
+        "fx_3m_return": "yahoo:2026-12",
         "fx_carry": "derived:policy_rate_diff",
         "gdp_consensus": "imf_weo:2026",
         "gdp_growth": "world_bank:2025",
@@ -1182,7 +1194,7 @@
             "signal": 0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [
               "investor demand"
@@ -1225,9 +1237,9 @@
           "top_negative_drivers": [
             {
               "feature": "fx_3m_return_rank",
-              "value": -1.0,
+              "value": -0.6,
               "weight": 0.2,
-              "contribution": -0.2
+              "contribution": -0.12
             },
             {
               "feature": "news_pressure_rank",
@@ -1244,8 +1256,8 @@
           ],
           "conviction": {
             "band": "medium",
-            "net_lean": 0.2927,
-            "top_driver_share": 0.2439,
+            "net_lean": 0.4324,
+            "top_driver_share": 0.2703,
             "top_driver": "fx_carry",
             "narrative": "agrees"
           }
@@ -1264,7 +1276,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1326,7 +1338,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1382,7 +1394,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1448,9 +1460,9 @@
       "iso3": "EUR",
       "provenance": {
         "curve_slope_2s10s": "mock",
-        "equity_3m_return": "yahoo:2026-11",
+        "equity_3m_return": "yahoo:2026-12",
         "equity_forward_pe": "mock",
-        "fx_3m_return": "yahoo:2026-11",
+        "fx_3m_return": "yahoo:2026-12",
         "fx_carry": "derived:policy_rate_diff",
         "gdp_consensus": "imf_weo:2026",
         "gdp_growth": "world_bank:2025",
@@ -1482,7 +1494,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1511,9 +1523,9 @@
           "top_negative_drivers": [
             {
               "feature": "fx_3m_return_rank",
-              "value": -0.6,
+              "value": -1.0,
               "weight": 0.2,
-              "contribution": -0.12
+              "contribution": -0.2
             },
             {
               "feature": "fx_carry_rank",
@@ -1530,8 +1542,8 @@
           ],
           "conviction": {
             "band": "medium",
-            "net_lean": 0.2,
-            "top_driver_share": 0.4,
+            "net_lean": 0.3684,
+            "top_driver_share": 0.5263,
             "top_driver": "fx_3m_return",
             "narrative": "no_view"
           }
@@ -1550,7 +1562,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1608,7 +1620,7 @@
             "signal": -0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [],
             "negative_factors": [
@@ -1686,7 +1698,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-11-30T23:59:59Z",
+            "as_of": "2026-12-02T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
