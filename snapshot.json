@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "methodology_version": "v0.2",
   "data_source": "live",
   "universe": [
@@ -50,7 +50,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -106,7 +106,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -170,7 +170,7 @@
             "signal": 0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [
               "resilient"
@@ -205,9 +205,9 @@
             },
             {
               "feature": "equity_3m_return_rank",
-              "value": 0.6,
+              "value": 0.2,
               "weight": 0.25,
-              "contribution": 0.15
+              "contribution": 0.05
             }
           ],
           "top_negative_drivers": [
@@ -219,9 +219,9 @@
             }
           ],
           "conviction": {
-            "band": "high",
-            "net_lean": 0.6386,
-            "top_driver_share": 0.3614,
+            "band": "medium",
+            "net_lean": 0.589,
+            "top_driver_share": 0.411,
             "top_driver": "growth_surprise",
             "narrative": "agrees"
           }
@@ -240,7 +240,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -334,7 +334,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -366,17 +366,11 @@
               "value": -1.0,
               "weight": 0.3,
               "contribution": -0.3
-            },
-            {
-              "feature": "fx_3m_return_rank",
-              "value": -0.2,
-              "weight": 0.2,
-              "contribution": -0.04
             }
           ],
           "conviction": {
-            "band": "low",
-            "net_lean": 0.1282,
+            "band": "medium",
+            "net_lean": 0.2308,
             "top_driver_share": 0.3846,
             "top_driver": "growth_surprise",
             "narrative": "no_view"
@@ -396,7 +390,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -452,7 +446,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -487,15 +481,15 @@
             },
             {
               "feature": "equity_3m_return_rank",
-              "value": -1.0,
+              "value": -0.6,
               "weight": 0.25,
-              "contribution": -0.25
+              "contribution": -0.15
             }
           ],
           "conviction": {
             "band": "low",
-            "net_lean": 0.134,
-            "top_driver_share": 0.3093,
+            "net_lean": 0.0345,
+            "top_driver_share": 0.3448,
             "top_driver": "growth_surprise",
             "narrative": "no_view"
           }
@@ -516,7 +510,7 @@
             "signal": -0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [],
             "negative_factors": [
@@ -611,9 +605,9 @@
       },
       "signals": {
         "fx": {
-          "deterministic": -1.0,
+          "deterministic": -0.6,
           "rag": 0.0,
-          "final": -1.0,
+          "final": -0.6,
           "driver": "Negative FX signal led by policy surprise and cross-sectional currency momentum/carry inputs.",
           "rag_summary": "No point-in-time evidence is available for this country, asset, and horizon.",
           "rag_confidence": 0.0,
@@ -624,7 +618,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -680,7 +674,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -723,9 +717,9 @@
           }
         },
         "equity": {
-          "deterministic": -1.0,
+          "deterministic": -0.6,
           "rag": -0.5,
-          "final": -0.9125,
+          "final": -0.5825,
           "driver": "Negative equity signal led by equity forward pe, combining growth, PMI, momentum, and valuation ranks.",
           "rag_summary": "Bearish 3m narrative from 1 cited evidence item(s).",
           "rag_confidence": 0.7,
@@ -738,7 +732,7 @@
             "signal": -0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [],
             "negative_factors": [
@@ -760,13 +754,13 @@
           },
           "top_positive_drivers": [
             {
-              "feature": "pmi_surprise_rank",
-              "value": 0.2,
+              "feature": "equity_3m_return_rank",
+              "value": 0.6,
               "weight": 0.25,
-              "contribution": 0.05
+              "contribution": 0.15
             },
             {
-              "feature": "equity_3m_return_rank",
+              "feature": "pmi_surprise_rank",
               "value": 0.2,
               "weight": 0.25,
               "contribution": 0.05
@@ -793,9 +787,9 @@
             }
           ],
           "conviction": {
-            "band": "high",
-            "net_lean": 0.6078,
-            "top_driver_share": 0.3922,
+            "band": "medium",
+            "net_lean": 0.3443,
+            "top_driver_share": 0.3279,
             "top_driver": "equity_forward_pe",
             "narrative": "agrees"
           }
@@ -814,7 +808,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -864,9 +858,9 @@
         }
       },
       "composite": {
-        "deterministic": -0.6,
+        "deterministic": -0.4,
         "rag": -0.125,
-        "final": -0.5781
+        "final": -0.3956
       }
     },
     "Japan": {
@@ -895,9 +889,9 @@
       },
       "signals": {
         "fx": {
-          "deterministic": -0.6,
+          "deterministic": -1.0,
           "rag": -0.5,
-          "final": -0.5825,
+          "final": -0.9125,
           "driver": "Negative FX signal led by fx carry and cross-sectional currency momentum/carry inputs.",
           "rag_summary": "Bearish 3m narrative from 1 cited evidence item(s).",
           "rag_confidence": 0.7,
@@ -910,7 +904,7 @@
             "signal": -0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [],
             "negative_factors": [
@@ -936,12 +930,6 @@
               "value": -0.6,
               "weight": -0.1,
               "contribution": 0.06
-            },
-            {
-              "feature": "fx_3m_return_rank",
-              "value": 0.2,
-              "weight": 0.2,
-              "contribution": 0.04
             }
           ],
           "top_negative_drivers": [
@@ -966,7 +954,7 @@
           ],
           "conviction": {
             "band": "high",
-            "net_lean": 0.6296,
+            "net_lean": 0.7778,
             "top_driver_share": 0.3704,
             "top_driver": "fx_carry",
             "narrative": "agrees"
@@ -986,7 +974,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1042,7 +1030,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1104,7 +1092,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1160,9 +1148,9 @@
         }
       },
       "composite": {
-        "deterministic": 0.1,
+        "deterministic": 0.0,
         "rag": -0.125,
-        "final": 0.1044
+        "final": 0.0219
       }
     },
     "Brazil": {
@@ -1206,7 +1194,7 @@
             "signal": 0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [
               "investor demand"
@@ -1288,7 +1276,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1337,10 +1325,10 @@
           }
         },
         "equity": {
-          "deterministic": -0.6,
+          "deterministic": -1.0,
           "rag": 0.0,
-          "final": -0.6,
-          "driver": "Negative equity signal led by growth surprise, combining growth, PMI, momentum, and valuation ranks.",
+          "final": -1.0,
+          "driver": "Negative equity signal led by equity 3m return, combining growth, PMI, momentum, and valuation ranks.",
           "rag_summary": "No point-in-time evidence is available for this country, asset, and horizon.",
           "rag_confidence": 0.0,
           "rag_effective_weight": 0.0,
@@ -1350,7 +1338,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1367,9 +1355,9 @@
           "top_negative_drivers": [
             {
               "feature": "equity_3m_return_rank",
-              "value": -0.6,
+              "value": -1.0,
               "weight": 0.25,
-              "contribution": -0.15
+              "contribution": -0.25
             },
             {
               "feature": "equity_forward_pe_rank",
@@ -1386,9 +1374,9 @@
           ],
           "conviction": {
             "band": "medium",
-            "net_lean": 0.3898,
-            "top_driver_share": 0.3051,
-            "top_driver": "growth_surprise",
+            "net_lean": 0.4783,
+            "top_driver_share": 0.3623,
+            "top_driver": "equity_3m_return",
             "narrative": "no_view"
           }
         },
@@ -1406,7 +1394,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1462,9 +1450,9 @@
         }
       },
       "composite": {
-        "deterministic": 0.3,
+        "deterministic": 0.2,
         "rag": 0.125,
-        "final": 0.2956
+        "final": 0.1956
       }
     },
     "Euro Area": {
@@ -1506,7 +1494,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1574,7 +1562,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
@@ -1632,7 +1620,7 @@
             "signal": -0.5,
             "confidence": 0.7,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 1,
             "positive_factors": [],
             "negative_factors": [
@@ -1710,7 +1698,7 @@
             "signal": 0.0,
             "confidence": 0.0,
             "horizon": "3m",
-            "as_of": "2026-12-23T23:59:59Z",
+            "as_of": "2026-12-24T23:59:59Z",
             "evidence_count": 0,
             "positive_factors": [],
             "negative_factors": [],
